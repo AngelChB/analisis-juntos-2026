@@ -53,4 +53,4 @@ SQL Server 2019, SQL Server Management Studio y Power BI Desktop.
 
 ## Fuente
 
-Datos del Programa JUNTOS, Plataforma Nacional de Datos Abiertos del Perú, bajo licencia [ODC-BY](https://opendatacommons.org/licenses/by/1-0/).
+Datos del Programa JUNTOS, publicados en la [Plataforma Nacional de Datos Abiertos del Perú](https://www.datosabiertos.gob.pe/dataset/resumen-de-hogares-afiliados-y-abonados-por-ubigeo-2026-programa-juntos), bajo licencia [ODC-BY](https://opendatacommons.org/licenses/by/1-0/).

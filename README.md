@@ -45,7 +45,7 @@ Con el filtro de departamento, por ejemplo Piura:
 ## Calidad de los datos
 
 - Revisé los datos y no encontré valores vacíos, duplicados ni negativos.
-- En 420 filas (4.5 %) hay más abonados que afiliados. La diferencia es pequeña y no sé por qué pasa. No las borré.
+- En 420 filas (4.5 %) hay más abonados que afiliados.
 
 ## Herramientas
 
